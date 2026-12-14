@@ -2,12 +2,10 @@
 <html>
 <head>
     <title>@yield('title', 'Training Institute')</title>
+    <meta name="csrf-token" content="{{ csrf_token() }}">
 </head>
 <body>
-    <nav>
-        <a href="{{ route('students.index') }}">Students</a> |
-        <a href="{{ route('courses.index') }}">Courses</a>
-    </nav>
+    <x-navbar />
     <hr>
 
     @if(session('success'))
