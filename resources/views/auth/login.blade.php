@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Login</title>
+    <meta name="csrf-token" content="{{ csrf_token() }}">
 </head>
 <body style="font-family: sans-serif; max-width: 400px; margin: 60px auto;">
     <h2>Login</h2>
